@@ -1,1 +1,2 @@
 # dealsoldier
+Deal hunting app
